@@ -2,9 +2,6 @@
 /CMakeCache.txt
 /cmake-build-*
 
-/parlay/parlaylib/build/
-/parlay/build/
-
 *.o
 *.obj
 *.so
